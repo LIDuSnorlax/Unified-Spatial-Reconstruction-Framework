@@ -1,0 +1,26 @@
+Grid [18 14 24] voxels 6048
+Integrated scan 0
+Integrated scan 1
+Integrated scan 2
+Native metric field saved /tmp/tmp37ct2qy8/field
+Similarity candidate {'s': 0.43684513491429294, 'R': [[0.16484418884709262, 0.9798443149699089, 0.11283400118977295], [-0.505318299593872, 0.1821444789144352, -0.8434908445837129], [-0.8470417991450607, 0.08202747845776227, 0.5251587219869432]], 't': [0.1388368254620343, 0.1221510696220402, 0.6808262836181767], 'cost': 0.04905062786055374, 'coverage': 0.9402985074626866, 'median': 0.025624307114277857, 'free': 0.0, 'visibility_support': 1.0, 'visibility_agreement': 0.9, 'occluded_fraction': 0.0, 'ray_mae_capped': 0.026614608595167448, 'fit_ray_mae_capped': 0.026614608595167448, 'heldout_ray_mae_capped': 0.01737357437553548, 'heldout_ray_count': 17, 'heldout_camera_grouped': False, 'ambiguity_gap': 0.02413074052786843, 'scale_bounds': [np.float64(0.43684513491401994), np.float64(3.7443868706915993)], 'heldout_visibility_support': 1.0, 'heldout_visibility_agreement': 0.9411764705882353, 'heldout_occluded_fraction': 0.0, 'gate_failures': ['ambiguity', 'scale_bounds'], 'accepted': False}
+BA 0 [{'iteration': 0, 'before_px': 0.0, 'after_px': 0.07802723928090045, 'cost': 11.468848146787996, 'nfev': 7}]
+Localized 3 / 3
+Device cpu
+Camera supervision rays 38
+{'step': 1, 'loss': 0.20728906989097595, 'rgb': 0.013576901517808437, 'geometry': 3.2030069828033447, 'camera_depth': 25.92976188659668, 'reprojection': 0.003216254524886608, 'pose_delta_max': 9.999983740272e-05}
+Camera supervision rays 34
+Camera supervision rays 36
+Camera supervision rays 31
+{'step': 4, 'loss': 0.1846015453338623, 'rgb': 0.011558778584003448, 'geometry': 3.256592035293579, 'camera_depth': 21.581621170043945, 'reprojection': 0.0028363019227981567, 'pose_delta_max': 0.0002001234097406268}
+Saved /tmp/tmp37ct2qy8/field/blind/smoke
+{'M': {'accepted_rays': 102, 'input_rays': 129, 'updated_voxels': 147}, 'N': {'accepted_rays': 0, 'input_rays': 0, 'updated_voxels': 0}, 'changed_voxels': 147, 'max_tsdf_change_mm': 2.916764497756958, 'zero_crossings': 280, 'gt_assisted': False, 'inferred_not_independent': True, 'unknown_space_unchanged': True, 'source_counts_unchanged': True}
+Saved appearance /tmp/tmp37ct2qy8/field/blind/smoke
+Device cpu
+Camera supervision rays 38
+{'step': 1, 'loss': 0.20474088191986084, 'rgb': 0.012534916400909424, 'geometry': 3.205275297164917, 'camera_depth': 25.619441986083984, 'reprojection': 0.003252179129049182, 'pose_delta_max': 9.999975736718625e-05}
+Camera supervision rays 34
+{'step': 2, 'loss': 0.17920754849910736, 'rgb': 0.012438520789146423, 'geometry': 2.9731810092926025, 'camera_depth': 21.460485458374023, 'reprojection': 0.002977164462208748, 'pose_delta_max': 9.999975736718625e-05}
+Saved /tmp/tmp37ct2qy8/field/blind/round2
+{'M': {'accepted_rays': 102, 'input_rays': 129, 'updated_voxels': 147}, 'N': {'accepted_rays': 0, 'input_rays': 0, 'updated_voxels': 0}, 'changed_voxels': 147, 'max_tsdf_change_mm': 2.9167792797088623, 'zero_crossings': 280, 'gt_assisted': False, 'inferred_not_independent': True, 'unknown_space_unchanged': True, 'source_counts_unchanged': True}
+SELFTEST PASS (no GT directory)

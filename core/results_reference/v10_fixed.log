@@ -1,0 +1,98 @@
+(usf) E:\A0Render\Render\reconstruction\USF_V10>python usf.py train --mode controlled --optimize fixed --run-name fixed --steps 5000
+Device cuda
+Camera supervision rays 1479
+{'step': 1, 'loss': 0.21432510018348694, 'rgb': 0.07452133297920227, 'geometry': 5.225377559661865, 'camera_depth': 7.052975654602051, 'reprojection': 0.03133441507816315, 'pose_delta_max': 0.0}
+{'step': 100, 'loss': 0.08287046104669571, 'rgb': 0.018101751804351807, 'geometry': 1.9347814321517944, 'camera_depth': 5.208299160003662, 'reprojection': 0.0315837636590004, 'pose_delta_max': 0.0}
+{'step': 200, 'loss': 0.03921855613589287, 'rgb': 0.009077304974198341, 'geometry': 0.907645046710968, 'camera_depth': 2.3849539756774902, 'reprojection': 0.06357796490192413, 'pose_delta_max': 0.0}
+Camera supervision rays 1472
+{'step': 300, 'loss': 0.022918475791811943, 'rgb': 0.006603991147130728, 'geometry': 0.445665568113327, 'camera_depth': 1.4724498987197876, 'reprojection': 0.03892330080270767, 'pose_delta_max': 0.0}
+{'step': 400, 'loss': 0.01716899499297142, 'rgb': 0.005267356988042593, 'geometry': 0.3481569290161133, 'camera_depth': 0.977569580078125, 'reprojection': 0.05065004527568817, 'pose_delta_max': 0.0}
+{'step': 500, 'loss': 0.01932658441364765, 'rgb': 0.005752500146627426, 'geometry': 0.3161401152610779, 'camera_depth': 1.443590760231018, 'reprojection': 0.03332919254899025, 'pose_delta_max': 0.0}
+Camera supervision rays 1510
+{'step': 600, 'loss': 0.01518335286527872, 'rgb': 0.005521806888282299, 'geometry': 0.2094781994819641, 'camera_depth': 1.0889897346496582, 'reprojection': 0.02703387662768364, 'pose_delta_max': 0.0}
+{'step': 700, 'loss': 0.010614147409796715, 'rgb': 0.003559793345630169, 'geometry': 0.22048188745975494, 'camera_depth': 0.5225698351860046, 'reprojection': 0.031867217272520065, 'pose_delta_max': 0.0}
+Camera supervision rays 1513
+{'step': 800, 'loss': 0.015037722885608673, 'rgb': 0.00518778245896101, 'geometry': 0.29876068234443665, 'camera_depth': 0.7666535973548889, 'reprojection': 0.04145897924900055, 'pose_delta_max': 0.0}
+{'step': 900, 'loss': 0.012094855308532715, 'rgb': 0.003703509923070669, 'geometry': 0.23296985030174255, 'camera_depth': 0.7392776012420654, 'reprojection': 0.03555991128087044, 'pose_delta_max': 0.0}
+{'step': 1000, 'loss': 0.009436145424842834, 'rgb': 0.003643820993602276, 'geometry': 0.1821434050798416, 'camera_depth': 0.4238363802433014, 'reprojection': 0.030274588614702225, 'pose_delta_max': 0.0}
+Camera supervision rays 1540
+{'step': 1100, 'loss': 0.010237371549010277, 'rgb': 0.002636031014844775, 'geometry': 0.2170860320329666, 'camera_depth': 0.6458690762519836, 'reprojection': 0.030274830758571625, 'pose_delta_max': 0.0}
+{'step': 1200, 'loss': 0.01104817632585764, 'rgb': 0.004010928329080343, 'geometry': 0.19142423570156097, 'camera_depth': 0.6358089447021484, 'reprojection': 0.029718441888689995, 'pose_delta_max': 0.0}
+Camera supervision rays 1481
+{'step': 1300, 'loss': 0.011201377026736736, 'rgb': 0.00435395073145628, 'geometry': 0.1729210615158081, 'camera_depth': 0.6703388094902039, 'reprojection': 0.037310924381017685, 'pose_delta_max': 0.0}
+{'step': 1400, 'loss': 0.010356654413044453, 'rgb': 0.004484627395868301, 'geometry': 0.18523412942886353, 'camera_depth': 0.42515626549720764, 'reprojection': 0.041564036160707474, 'pose_delta_max': 0.0}
+{'step': 1500, 'loss': 0.007514359895139933, 'rgb': 0.0028980462811887264, 'geometry': 0.12390724569559097, 'camera_depth': 0.4201349914073944, 'reprojection': 0.03749379888176918, 'pose_delta_max': 0.0}
+Camera supervision rays 1487
+{'step': 1600, 'loss': 0.007905492559075356, 'rgb': 0.00315181165933609, 'geometry': 0.1088363453745842, 'camera_depth': 0.5060925483703613, 'reprojection': 0.04649125784635544, 'pose_delta_max': 0.0}
+{'step': 1700, 'loss': 0.008990001864731312, 'rgb': 0.0034124727826565504, 'geometry': 0.13273759186267853, 'camera_depth': 0.5790656208992004, 'reprojection': 0.027448471635580063, 'pose_delta_max': 0.0}
+Camera supervision rays 1538
+{'step': 1800, 'loss': 0.009060962125658989, 'rgb': 0.002547789365053177, 'geometry': 0.10680592060089111, 'camera_depth': 0.8680800199508667, 'reprojection': 0.036655016243457794, 'pose_delta_max': 0.0}
+{'step': 1900, 'loss': 0.009231067262589931, 'rgb': 0.0034159745555371046, 'geometry': 0.11783074587583542, 'camera_depth': 0.6834717988967896, 'reprojection': 0.04111883044242859, 'pose_delta_max': 0.0}
+{'step': 2000, 'loss': 0.0076475441455841064, 'rgb': 0.003526994027197361, 'geometry': 0.1186511442065239, 'camera_depth': 0.3414306342601776, 'reprojection': 0.0403742641210556, 'pose_delta_max': 0.0}
+Camera supervision rays 1490
+{'step': 2100, 'loss': 0.00661953492090106, 'rgb': 0.0021756549831479788, 'geometry': 0.0916045680642128, 'camera_depth': 0.5147311687469482, 'reprojection': 0.03813270851969719, 'pose_delta_max': 0.0}
+{'step': 2200, 'loss': 0.005919910501688719, 'rgb': 0.0018244720995426178, 'geometry': 0.08388248085975647, 'camera_depth': 0.47633060812950134, 'reprojection': 0.036135561764240265, 'pose_delta_max': 0.0}
+Camera supervision rays 1519
+{'step': 2300, 'loss': 0.007584267295897007, 'rgb': 0.002201387193053961, 'geometry': 0.13335318863391876, 'camera_depth': 0.5348489880561829, 'reprojection': 0.04157155007123947, 'pose_delta_max': 0.0}
+{'step': 2400, 'loss': 0.006128665991127491, 'rgb': 0.002585491631180048, 'geometry': 0.06743087619543076, 'camera_depth': 0.42933952808380127, 'reprojection': 0.04785885661840439, 'pose_delta_max': 0.0}
+{'step': 2500, 'loss': 0.0065775983966887, 'rgb': 0.0023545704316347837, 'geometry': 0.10309872031211853, 'camera_depth': 0.4252180755138397, 'reprojection': 0.03496331721544266, 'pose_delta_max': 0.0}
+Camera supervision rays 1480
+{'step': 2600, 'loss': 0.007215468678623438, 'rgb': 0.0029450522270053625, 'geometry': 0.1333751380443573, 'camera_depth': 0.31235942244529724, 'reprojection': 0.041116707026958466, 'pose_delta_max': 0.0}
+{'step': 2700, 'loss': 0.0063195968978106976, 'rgb': 0.0025469702668488026, 'geometry': 0.1114136129617691, 'camera_depth': 0.30147212743759155, 'reprojection': 0.03699342906475067, 'pose_delta_max': 0.0}
+Camera supervision rays 1496
+{'step': 2800, 'loss': 0.0063820467330515385, 'rgb': 0.0021817288361489773, 'geometry': 0.11354242265224457, 'camera_depth': 0.37871599197387695, 'reprojection': 0.03588954359292984, 'pose_delta_max': 0.0}
+{'step': 2900, 'loss': 0.006651161704212427, 'rgb': 0.002994491718709469, 'geometry': 0.11518523097038269, 'camera_depth': 0.26201316714286804, 'reprojection': 0.042899541556835175, 'pose_delta_max': 0.0}
+{'step': 3000, 'loss': 0.005501940846443176, 'rgb': 0.00218504318036139, 'geometry': 0.07507460564374924, 'camera_depth': 0.3582385778427124, 'reprojection': 0.024212658405303955, 'pose_delta_max': 0.0}
+Camera supervision rays 1501
+{'step': 3100, 'loss': 0.008117573335766792, 'rgb': 0.0018921568989753723, 'geometry': 0.16641594469547272, 'camera_depth': 0.5733686685562134, 'reprojection': 0.030253740027546883, 'pose_delta_max': 0.0}
+{'step': 3200, 'loss': 0.005528108682483435, 'rgb': 0.0022059190087020397, 'geometry': 0.07471845299005508, 'camera_depth': 0.35790762305259705, 'reprojection': 0.038282327353954315, 'pose_delta_max': 0.0}
+Camera supervision rays 1489
+{'step': 3300, 'loss': 0.005902275908738375, 'rgb': 0.0019139559008181095, 'geometry': 0.06392772495746613, 'camera_depth': 0.5334952473640442, 'reprojection': 0.04228942096233368, 'pose_delta_max': 0.0}
+{'step': 3400, 'loss': 0.005694593768566847, 'rgb': 0.0016810668166726828, 'geometry': 0.110232412815094, 'camera_depth': 0.3540458083152771, 'reprojection': 0.038649313151836395, 'pose_delta_max': 0.0}
+{'step': 3500, 'loss': 0.00446901423856616, 'rgb': 0.0016366856871172786, 'geometry': 0.07319465279579163, 'camera_depth': 0.2657588720321655, 'reprojection': 0.03964123874902725, 'pose_delta_max': 0.0}
+Camera supervision rays 1527
+{'step': 3600, 'loss': 0.006286619696766138, 'rgb': 0.0020559607073664665, 'geometry': 0.11144843697547913, 'camera_depth': 0.3925630450248718, 'reprojection': 0.038875289261341095, 'pose_delta_max': 0.0}
+{'step': 3700, 'loss': 0.005339585244655609, 'rgb': 0.0021860459819436073, 'geometry': 0.09648603945970535, 'camera_depth': 0.23325203359127045, 'reprojection': 0.057558730244636536, 'pose_delta_max': 0.0}
+Camera supervision rays 1479
+{'step': 3800, 'loss': 0.006081482395529747, 'rgb': 0.002299585146829486, 'geometry': 0.06077950447797775, 'camera_depth': 0.5054285526275635, 'reprojection': 0.039164360612630844, 'pose_delta_max': 0.0}
+{'step': 3900, 'loss': 0.008332270197570324, 'rgb': 0.0025886467192322016, 'geometry': 0.07446221262216568, 'camera_depth': 0.8417441248893738, 'reprojection': 0.04565943777561188, 'pose_delta_max': 0.0}
+{'step': 4000, 'loss': 0.00551345432177186, 'rgb': 0.0019444830249994993, 'geometry': 0.08943523466587067, 'camera_depth': 0.34828904271125793, 'reprojection': 0.03882121294736862, 'pose_delta_max': 0.0}
+Camera supervision rays 1491
+{'step': 4100, 'loss': 0.005118991248309612, 'rgb': 0.0013753152452409267, 'geometry': 0.1091209352016449, 'camera_depth': 0.3051566779613495, 'reprojection': 0.03547395020723343, 'pose_delta_max': 0.0}
+{'step': 4200, 'loss': 0.0063399444334208965, 'rgb': 0.0022163500543683767, 'geometry': 0.10605969280004501, 'camera_depth': 0.3943646550178528, 'reprojection': 0.030577607452869415, 'pose_delta_max': 0.0}
+Camera supervision rays 1460
+{'step': 4300, 'loss': 0.007167966570705175, 'rgb': 0.0016066906973719597, 'geometry': 0.10263077169656754, 'camera_depth': 0.6926019191741943, 'reprojection': 0.04565113037824631, 'pose_delta_max': 0.0}
+{'step': 4400, 'loss': 0.007853783667087555, 'rgb': 0.002753431908786297, 'geometry': 0.1510981172323227, 'camera_depth': 0.4074897766113281, 'reprojection': 0.04094059020280838, 'pose_delta_max': 0.0}
+{'step': 4500, 'loss': 0.007524327374994755, 'rgb': 0.003072422929108143, 'geometry': 0.11568363010883331, 'camera_depth': 0.41874757409095764, 'reprojection': 0.04449373483657837, 'pose_delta_max': 0.0}
+Camera supervision rays 1516
+{'step': 4600, 'loss': 0.004583075176924467, 'rgb': 0.0013781210873275995, 'geometry': 0.09639013558626175, 'camera_depth': 0.24479874968528748, 'reprojection': 0.05315735191106796, 'pose_delta_max': 0.0}
+{'step': 4700, 'loss': 0.006182489451020956, 'rgb': 0.0019902100320905447, 'geometry': 0.0857849195599556, 'camera_depth': 0.4898025095462799, 'reprojection': 0.027568459510803223, 'pose_delta_max': 0.0}
+Camera supervision rays 1444
+{'step': 4800, 'loss': 0.006443904712796211, 'rgb': 0.0019573902245610952, 'geometry': 0.1063833013176918, 'camera_depth': 0.4612866938114166, 'reprojection': 0.052414655685424805, 'pose_delta_max': 0.0}
+{'step': 4900, 'loss': 0.006370700895786285, 'rgb': 0.0029778066091239452, 'geometry': 0.08511088788509369, 'camera_depth': 0.32920971512794495, 'reprojection': 0.04462795704603195, 'pose_delta_max': 0.0}
+{'step': 5000, 'loss': 0.005952019244432449, 'rgb': 0.0022319559939205647, 'geometry': 0.07588959485292435, 'camera_depth': 0.4325285255908966, 'reprojection': 0.03962864354252815, 'pose_delta_max': 0.0}
+Saved E:\A0Render\Render\results\scene_chair_002_full\usf_v10\controlled\fixed
+
+(usf) E:\A0Render\Render\reconstruction\USF_V10>python usf.py export --mode controlled --run-name fixed\
+{'M': {'accepted_rays': 960, 'input_rays': 1345, 'updated_voxels': 3452}, 'N': {'accepted_rays': 9291, 'input_rays': 9662, 'updated_voxels': 58720}, 'changed_voxels': 60958, 'max_tsdf_change_mm': 5.0608390010893345, 'zero_crossings': 63840, 'gt_assisted': True, 'inferred_not_independent': True, 'unknown_space_unchanged': True, 'source_counts_unchanged': True}
+Saved appearance E:\A0Render\Render\results\scene_chair_002_full\usf_v10\controlled\fixed
+
+(usf) E:\A0Render\Render\reconstruction\USF_V10>
+(usf) E:\A0Render\Render\reconstruction\USF_V10>python usf.py evaluate --mode controlled --run-name fixed
+{'evaluation_only': True, 'alignment': 'SE3 from LiDAR centers only', 'registered': 42, 'total': 78, 'ate_rmse_mm': 27.09333354882312, 'rotation_mean_deg': 0.8495480462757619}
+
+(usf) E:\A0Render\Render\reconstruction\USF_V10>python usf.py render --mode controlled --run-name fixed
+{'id': '0010', 'psnr': 24.30687189102173, 'target_psnr': 19.9661386013031, 'ssim': 0.8340404629707336, 'coverage': 0.988819738943658, 'rmse_mm': 142.1891152858734, 'mae_mm': 57.72137641906738, 'bias_mm': 54.26611006259918}
+{'id': '0020', 'psnr': 29.237704277038574, 'target_psnr': 24.739890098571777, 'ssim': 0.8711278438568115, 'coverage': 0.9960655384283712, 'rmse_mm': 129.82843816280365, 'mae_mm': 61.194103211164474, 'bias_mm': 24.04749020934105}
+{'id': '0040', 'psnr': 23.118278980255127, 'target_psnr': 20.28217077255249, 'ssim': 0.8353424668312073, 'coverage': 1.0, 'rmse_mm': 111.45925521850586, 'mae_mm': 48.127446323633194, 'bias_mm': 41.051674634218216}
+{'id': '0050', 'psnr': 29.384777545928955, 'target_psnr': 26.176788806915283, 'ssim': 0.8754716515541077, 'coverage': 0.9991061270924753, 'rmse_mm': 96.76885604858398, 'mae_mm': 39.23643380403519, 'bias_mm': 13.916238211095333}
+{'id': '0070', 'psnr': 25.75434446334839, 'target_psnr': 23.52621078491211, 'ssim': 0.8638038635253906, 'coverage': 1.0, 'rmse_mm': 120.95336616039276, 'mae_mm': 61.998866498470306, 'bias_mm': -17.67371967434883}
+{'id': '0080', 'psnr': 29.23551082611084, 'target_psnr': 26.339111328125, 'ssim': 0.8901052474975586, 'coverage': 1.0, 'rmse_mm': 95.23672610521317, 'mae_mm': 36.94988414645195, 'bias_mm': 6.825255695730448}
+
+(usf) E:\A0Render\Render\reconstruction\USF_V10>python usf.py field-evaluate --mode controlled --run-name fixed
+{'id': '0010', 'target_rays': 4514, 'original_coverage': 0.9902525476295968, 'fused_coverage': 0.9904740806380151, 'common_coverage': 0.9902525476295968, 'original': {'count': 4470, 'rmse_mm': 49.66378957033157, 'mae_mm': 13.476837426424026, 'bias_mm': 0.6101340404711664}, 'fused': {'count': 4471, 'rmse_mm': 49.64249208569527, 'mae_mm': 13.430644758045673, 'bias_mm': 0.6038051215000451}, 'original_common': {'count': 4470, 'rmse_mm': 49.66378957033157, 'mae_mm': 13.476837426424026, 'bias_mm': 0.6101340404711664}, 'fused_common': {'count': 4470, 'rmse_mm': 49.64673891663551, 'mae_mm': 13.428259640932083, 'bias_mm': 0.5985499010421336}}
+{'id': '0020', 'target_rays': 4647, 'original_coverage': 0.9896707553260168, 'fused_coverage': 0.9892403701312675, 'common_coverage': 0.9892403701312675, 'original': {'count': 4599, 'rmse_mm': 79.70979809761047, 'mae_mm': 33.20147842168808, 'bias_mm': -24.15900118649006}, 'fused': {'count': 4597, 'rmse_mm': 78.97935807704926, 'mae_mm': 33.05502608418465, 'bias_mm': -24.36031401157379}, 'original_common': {'count': 4597, 'rmse_mm': 79.72034066915512, 'mae_mm': 33.19544717669487, 'bias_mm': -24.176711216568947}, 'fused_common': {'count': 4597, 'rmse_mm': 78.97935807704926, 'mae_mm': 33.05502608418465, 'bias_mm': -24.36031401157379}}
+{'id': '0040', 'target_rays': 4212, 'original_coverage': 0.9995251661918328, 'fused_coverage': 0.9995251661918328, 'common_coverage': 0.9995251661918328, 'original': {'count': 4210, 'rmse_mm': 56.47386983036995, 'mae_mm': 20.190291106700897, 'bias_mm': -9.285150095820427}, 'fused': {'count': 4210, 'rmse_mm': 56.438952684402466, 'mae_mm': 20.10052651166916, 'bias_mm': -9.276089258491993}, 'original_common': {'count': 4210, 'rmse_mm': 56.47386983036995, 'mae_mm': 20.190291106700897, 'bias_mm': -9.285150095820427}, 'fused_common': {'count': 4210, 'rmse_mm': 56.438952684402466, 'mae_mm': 20.10052651166916, 'bias_mm': -9.276089258491993}}
+{'id': '0050', 'target_rays': 6159, 'original_coverage': 0.9902581587920117, 'fused_coverage': 0.9902581587920117, 'common_coverage': 0.9902581587920117, 'original': {'count': 6099, 'rmse_mm': 73.05271923542023, 'mae_mm': 29.096126556396484, 'bias_mm': -20.86058259010315}, 'fused': {'count': 6099, 'rmse_mm': 72.79786467552185, 'mae_mm': 29.03665043413639, 'bias_mm': -20.90384252369404}, 'original_common': {'count': 6099, 'rmse_mm': 73.05271923542023, 'mae_mm': 29.096126556396484, 'bias_mm': -20.86058259010315}, 'fused_common': {'count': 6099, 'rmse_mm': 72.79786467552185, 'mae_mm': 29.03665043413639, 'bias_mm': -20.90384252369404}}
+{'id': '0070', 'target_rays': 3257, 'original_coverage': 1.0, 'fused_coverage': 1.0, 'common_coverage': 1.0, 'original': {'count': 3257, 'rmse_mm': 153.10679376125336, 'mae_mm': 70.06390392780304, 'bias_mm': -53.588081151247025}, 'fused': {'count': 3257, 'rmse_mm': 152.80617773532867, 'mae_mm': 70.05780190229416, 'bias_mm': -54.24255132675171}, 'original_common': {'count': 3257, 'rmse_mm': 153.10679376125336, 'mae_mm': 70.06390392780304, 'bias_mm': -53.588081151247025}, 'fused_common': {'count': 3257, 'rmse_mm': 152.80617773532867, 'mae_mm': 70.05780190229416, 'bias_mm': -54.24255132675171}}
+{'id': '0080', 'target_rays': 5763, 'original_coverage': 0.9878535484990456, 'fused_coverage': 0.9878535484990456, 'common_coverage': 0.9878535484990456, 'original': {'count': 5693, 'rmse_mm': 79.03920114040375, 'mae_mm': 27.28189527988434, 'bias_mm': -16.01867936551571}, 'fused': {'count': 5693, 'rmse_mm': 79.50262725353241, 'mae_mm': 27.356645092368126, 'bias_mm': -15.9787368029356}, 'original_common': {'count': 5693, 'rmse_mm': 79.03920114040375, 'mae_mm': 27.28189527988434, 'bias_mm': -16.01867936551571}, 'fused_common': {'count': 5693, 'rmse_mm': 79.50262725353241, 'mae_mm': 27.356645092368126, 'bias_mm': -15.9787368029356}}

@@ -1,0 +1,36 @@
+{
+  "width": 800,
+  "height": 800,
+  "K": [
+    [
+      777.7777777777777,
+      0,
+      400.0
+    ],
+    [
+      0,
+      777.7777777777777,
+      400.0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "pixel_convention": "pixel centers x+0.5,y+0.5",
+  "distortion": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "lidar": {
+    "horizontal_samples": 360,
+    "vertical_samples": 192,
+    "horizontal_fov_deg": 55.0,
+    "vertical_fov_deg": 60.0,
+    "axes": "x right y down z forward"
+  }
+}

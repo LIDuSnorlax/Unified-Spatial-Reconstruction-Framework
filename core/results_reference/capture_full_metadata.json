@@ -1,0 +1,579 @@
+{
+  "status": "complete",
+  "version": "1.1",
+  "quick": false,
+  "engine": "CYCLES",
+  "blender_version": "4.5.3 LTS",
+  "source_blend": "E:\\A0Render\\Render\\model\\17-chair-blend\\Modern Chair of mine1.blend",
+  "unit_scale_m": 0.26645076100291554,
+  "original_unit_scale_m": 1.0,
+  "assumed_target_height_m": 1.0,
+  "target_height_m": 1.0,
+  "target_mesh_objects": [
+    "Cube.003",
+    "Cube.002",
+    "Cube"
+  ],
+  "target_center_m": [
+    0.006771926378614973,
+    0.021313817113239094,
+    0.5144432683370637
+  ],
+  "target_diagonal_m": 1.2240607694171914,
+  "mesh_objects": [
+    "Cube.003",
+    "Cube.002",
+    "Cube",
+    "Plane"
+  ],
+  "rgb_count": 90,
+  "lidar_count": 24,
+  "lidar_noise_m": 0.005,
+  "lidar_dropout": 0.01,
+  "seed": 2026,
+  "depth": "range along unit ray; z optical-axis depth; NaN invalid",
+  "normals": "world geometric triangle normals",
+  "rgb_stats": [
+    {
+      "id": "0000",
+      "valid_depth_pixels": 476538,
+      "target_pixels": 68624,
+      "split": "train"
+    },
+    {
+      "id": "0001",
+      "valid_depth_pixels": 475191,
+      "target_pixels": 68469,
+      "split": "train"
+    },
+    {
+      "id": "0002",
+      "valid_depth_pixels": 476111,
+      "target_pixels": 67835,
+      "split": "train"
+    },
+    {
+      "id": "0003",
+      "valid_depth_pixels": 476972,
+      "target_pixels": 68112,
+      "split": "train"
+    },
+    {
+      "id": "0004",
+      "valid_depth_pixels": 477910,
+      "target_pixels": 68343,
+      "split": "train"
+    },
+    {
+      "id": "0005",
+      "valid_depth_pixels": 480014,
+      "target_pixels": 73024,
+      "split": "train"
+    },
+    {
+      "id": "0006",
+      "valid_depth_pixels": 482890,
+      "target_pixels": 77076,
+      "split": "train"
+    },
+    {
+      "id": "0007",
+      "valid_depth_pixels": 486999,
+      "target_pixels": 79475,
+      "split": "train"
+    },
+    {
+      "id": "0008",
+      "valid_depth_pixels": 486969,
+      "target_pixels": 79135,
+      "split": "train"
+    },
+    {
+      "id": "0009",
+      "valid_depth_pixels": 482814,
+      "target_pixels": 76793,
+      "split": "train"
+    },
+    {
+      "id": "0010",
+      "valid_depth_pixels": 479919,
+      "target_pixels": 72569,
+      "split": "validation"
+    },
+    {
+      "id": "0011",
+      "valid_depth_pixels": 477832,
+      "target_pixels": 67810,
+      "split": "train"
+    },
+    {
+      "id": "0012",
+      "valid_depth_pixels": 476896,
+      "target_pixels": 67710,
+      "split": "train"
+    },
+    {
+      "id": "0013",
+      "valid_depth_pixels": 476028,
+      "target_pixels": 67570,
+      "split": "train"
+    },
+    {
+      "id": "0014",
+      "valid_depth_pixels": 475100,
+      "target_pixels": 68393,
+      "split": "train"
+    },
+    {
+      "id": "0015",
+      "valid_depth_pixels": 476433,
+      "target_pixels": 68795,
+      "split": "test"
+    },
+    {
+      "id": "0016",
+      "valid_depth_pixels": 475449,
+      "target_pixels": 72323,
+      "split": "train"
+    },
+    {
+      "id": "0017",
+      "valid_depth_pixels": 475522,
+      "target_pixels": 71608,
+      "split": "train"
+    },
+    {
+      "id": "0018",
+      "valid_depth_pixels": 475537,
+      "target_pixels": 71114,
+      "split": "train"
+    },
+    {
+      "id": "0019",
+      "valid_depth_pixels": 475952,
+      "target_pixels": 69780,
+      "split": "train"
+    },
+    {
+      "id": "0020",
+      "valid_depth_pixels": 476926,
+      "target_pixels": 74223,
+      "split": "validation"
+    },
+    {
+      "id": "0021",
+      "valid_depth_pixels": 478116,
+      "target_pixels": 78189,
+      "split": "train"
+    },
+    {
+      "id": "0022",
+      "valid_depth_pixels": 480138,
+      "target_pixels": 84094,
+      "split": "train"
+    },
+    {
+      "id": "0023",
+      "valid_depth_pixels": 480154,
+      "target_pixels": 81046,
+      "split": "train"
+    },
+    {
+      "id": "0024",
+      "valid_depth_pixels": 478159,
+      "target_pixels": 77978,
+      "split": "train"
+    },
+    {
+      "id": "0025",
+      "valid_depth_pixels": 476983,
+      "target_pixels": 73981,
+      "split": "train"
+    },
+    {
+      "id": "0026",
+      "valid_depth_pixels": 476013,
+      "target_pixels": 70268,
+      "split": "train"
+    },
+    {
+      "id": "0027",
+      "valid_depth_pixels": 475597,
+      "target_pixels": 70300,
+      "split": "train"
+    },
+    {
+      "id": "0028",
+      "valid_depth_pixels": 475598,
+      "target_pixels": 71069,
+      "split": "train"
+    },
+    {
+      "id": "0029",
+      "valid_depth_pixels": 475551,
+      "target_pixels": 71919,
+      "split": "test"
+    },
+    {
+      "id": "0030",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 80554,
+      "split": "train"
+    },
+    {
+      "id": "0031",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 72045,
+      "split": "train"
+    },
+    {
+      "id": "0032",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 65480,
+      "split": "train"
+    },
+    {
+      "id": "0033",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 65020,
+      "split": "train"
+    },
+    {
+      "id": "0034",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 67517,
+      "split": "train"
+    },
+    {
+      "id": "0035",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 70026,
+      "split": "train"
+    },
+    {
+      "id": "0036",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 71714,
+      "split": "train"
+    },
+    {
+      "id": "0037",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 73618,
+      "split": "train"
+    },
+    {
+      "id": "0038",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 71823,
+      "split": "train"
+    },
+    {
+      "id": "0039",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 69862,
+      "split": "train"
+    },
+    {
+      "id": "0040",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 67271,
+      "split": "validation"
+    },
+    {
+      "id": "0041",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 65046,
+      "split": "train"
+    },
+    {
+      "id": "0042",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 65592,
+      "split": "train"
+    },
+    {
+      "id": "0043",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 72182,
+      "split": "train"
+    },
+    {
+      "id": "0044",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 80623,
+      "split": "train"
+    },
+    {
+      "id": "0045",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 87015,
+      "split": "test"
+    },
+    {
+      "id": "0046",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 89549,
+      "split": "train"
+    },
+    {
+      "id": "0047",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 91405,
+      "split": "train"
+    },
+    {
+      "id": "0048",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 92994,
+      "split": "train"
+    },
+    {
+      "id": "0049",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 94631,
+      "split": "train"
+    },
+    {
+      "id": "0050",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 98425,
+      "split": "validation"
+    },
+    {
+      "id": "0051",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 102841,
+      "split": "train"
+    },
+    {
+      "id": "0052",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 107365,
+      "split": "train"
+    },
+    {
+      "id": "0053",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 102438,
+      "split": "train"
+    },
+    {
+      "id": "0054",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 98381,
+      "split": "train"
+    },
+    {
+      "id": "0055",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 94637,
+      "split": "train"
+    },
+    {
+      "id": "0056",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 92591,
+      "split": "train"
+    },
+    {
+      "id": "0057",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 91012,
+      "split": "train"
+    },
+    {
+      "id": "0058",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 89263,
+      "split": "train"
+    },
+    {
+      "id": "0059",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 86926,
+      "split": "test"
+    },
+    {
+      "id": "0060",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 75359,
+      "split": "train"
+    },
+    {
+      "id": "0061",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 64078,
+      "split": "train"
+    },
+    {
+      "id": "0062",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 56657,
+      "split": "train"
+    },
+    {
+      "id": "0063",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 52016,
+      "split": "train"
+    },
+    {
+      "id": "0064",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 49302,
+      "split": "train"
+    },
+    {
+      "id": "0065",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 48242,
+      "split": "train"
+    },
+    {
+      "id": "0066",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 49557,
+      "split": "train"
+    },
+    {
+      "id": "0067",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 49555,
+      "split": "train"
+    },
+    {
+      "id": "0068",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 48364,
+      "split": "train"
+    },
+    {
+      "id": "0069",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 49428,
+      "split": "train"
+    },
+    {
+      "id": "0070",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 52122,
+      "split": "validation"
+    },
+    {
+      "id": "0071",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 56833,
+      "split": "train"
+    },
+    {
+      "id": "0072",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 64265,
+      "split": "train"
+    },
+    {
+      "id": "0073",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 75497,
+      "split": "train"
+    },
+    {
+      "id": "0074",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 91258,
+      "split": "train"
+    },
+    {
+      "id": "0075",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 86631,
+      "split": "test"
+    },
+    {
+      "id": "0076",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 83867,
+      "split": "train"
+    },
+    {
+      "id": "0077",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 82976,
+      "split": "train"
+    },
+    {
+      "id": "0078",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 83798,
+      "split": "train"
+    },
+    {
+      "id": "0079",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 86749,
+      "split": "train"
+    },
+    {
+      "id": "0080",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 92106,
+      "split": "validation"
+    },
+    {
+      "id": "0081",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 100450,
+      "split": "train"
+    },
+    {
+      "id": "0082",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 100516,
+      "split": "train"
+    },
+    {
+      "id": "0083",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 91935,
+      "split": "train"
+    },
+    {
+      "id": "0084",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 86745,
+      "split": "train"
+    },
+    {
+      "id": "0085",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 83699,
+      "split": "train"
+    },
+    {
+      "id": "0086",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 82890,
+      "split": "train"
+    },
+    {
+      "id": "0087",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 83817,
+      "split": "train"
+    },
+    {
+      "id": "0088",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 86651,
+      "split": "train"
+    },
+    {
+      "id": "0089",
+      "valid_depth_pixels": 640000,
+      "target_pixels": 91286,
+      "split": "test"
+    }
+  ],
+  "limitations": "Static evaluated visible meshes; no instance expansion, transparency or shader displacement in ray geometry. LiDAR XYZ only, independent ray directions but shared scene geometry. Target masks and target point subsets are GT-assisted; do not use in blind benchmarks. Physical scale is assumed if target height specified."
+}

@@ -1,0 +1,5 @@
+# Sofa showcase: recorded results
+
+Validation JSON files, known-pose triangulation and blind COLMAP metrics, and pilot V3 assisted registration metrics are copies of supplied experiment files. Test JSON files are transcriptions of the supplied evaluation console log, retaining per-view results and means. `comparison.csv` is derived from these records. No scene data or weights are included.
+
+The pilot registration has 16 scans; do not report its pose errors as full 48-scan results. The blind COLMAP result has 148/160 registered images in its largest component but severe pose-alignment errors; it is not the source of the showcase camera poses. Known-pose triangulation uses GT poses, masks and bounds. Test evaluation uses ten held-out RGB views at 512 square, 128 samples; range RMSE is the arithmetic mean of per-view RMSE on valid target rays, not pooled pixel RMSE. Coverage varies slightly between models. PSNR includes a black background; target PSNR is the more informative appearance measure. Validation selected U2; U3 is an experimental joint-information variant. Single scene, single seed, no statistical significance claim.

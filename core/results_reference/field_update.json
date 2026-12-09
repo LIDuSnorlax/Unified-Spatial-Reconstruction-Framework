@@ -1,0 +1,19 @@
+{
+  "M": {
+    "accepted_rays": 948,
+    "input_rays": 1326,
+    "updated_voxels": 3424
+  },
+  "N": {
+    "accepted_rays": 8841,
+    "input_rays": 9165,
+    "updated_voxels": 55980
+  },
+  "changed_voxels": 58393,
+  "max_tsdf_change_mm": 5.0591519102454185,
+  "zero_crossings": 63843,
+  "gt_assisted": true,
+  "inferred_not_independent": true,
+  "unknown_space_unchanged": true,
+  "source_counts_unchanged": true
+}

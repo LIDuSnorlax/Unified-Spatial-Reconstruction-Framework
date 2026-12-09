@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "accepted_camera_updates": 76871,
+  "rejected_or_zero_camera_updates": 15379,
+  "anchored_cameras": 41,
+  "total_cameras": 42,
+  "ray_gate_blocks": 18,
+  "ray_gate_rollbacks": 4,
+  "criterion": "fixed training landmark reprojection plus periodic original LiDAR first-hit agreement; no GT"
+}

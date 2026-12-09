@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "points": 1765,
+  "input_train_cameras": 160,
+  "cameras_with_tracks": 160,
+  "verified_matches": 372920,
+  "gated_matches": 26326,
+  "mean_reprojection_px": 0.7416805502456928,
+  "mean_track_length": 6.418130311614731,
+  "gt_camera_poses_used": true,
+  "gt_target_masks_and_bounds_used": true,
+  "gt_depth_used": false,
+  "frame": "GT world",
+  "min_views": 3
+}

@@ -1,0 +1,95 @@
+{
+  "split": "test",
+  "mean": {
+    "psnr_db": 37.97145669571509,
+    "target_psnr_db": 30.42782313806283,
+    "target_range_rmse_mm": 76.17809474468231,
+    "target_range_coverage": 0.9990139226027255,
+    "ssim": 0.9507186651229859
+  },
+  "per_view": [
+    {
+      "id": "0018",
+      "psnr_db": 35.761323516918466,
+      "target_psnr_db": 27.706093616821008,
+      "target_range_rmse_mm": 93.66319328546524,
+      "target_range_coverage": 0.9983792113933468,
+      "ssim": 0.9160844683647156
+    },
+    {
+      "id": "0035",
+      "psnr_db": 39.61105640385503,
+      "target_psnr_db": 31.496787107087126,
+      "target_range_rmse_mm": 178.07982861995697,
+      "target_range_coverage": 0.9992505854800937,
+      "ssim": 0.9754192233085632
+    },
+    {
+      "id": "0054",
+      "psnr_db": 35.84620865192993,
+      "target_psnr_db": 27.92467498116663,
+      "target_range_rmse_mm": 104.55301403999329,
+      "target_range_coverage": 0.9992885937870524,
+      "ssim": 0.9200877547264099
+    },
+    {
+      "id": "0071",
+      "psnr_db": 39.73726911418497,
+      "target_psnr_db": 32.272755728350276,
+      "target_range_rmse_mm": 77.72780954837799,
+      "target_range_coverage": 0.9988496617457753,
+      "ssim": 0.9735329747200012
+    },
+    {
+      "id": "0090",
+      "psnr_db": 35.9943488270965,
+      "target_psnr_db": 28.042306377735578,
+      "target_range_rmse_mm": 75.4941999912262,
+      "target_range_coverage": 0.9988046221277727,
+      "ssim": 0.9242010116577148
+    },
+    {
+      "id": "0107",
+      "psnr_db": 39.663973946960226,
+      "target_psnr_db": 32.245571932205685,
+      "target_range_rmse_mm": 51.24787241220474,
+      "target_range_coverage": 0.9994360275833782,
+      "ssim": 0.9719942212104797
+    },
+    {
+      "id": "0126",
+      "psnr_db": 36.49104620811314,
+      "target_psnr_db": 28.65282783482222,
+      "target_range_rmse_mm": 55.59755861759186,
+      "target_range_coverage": 0.9985037406483791,
+      "ssim": 0.9350735545158386
+    },
+    {
+      "id": "0143",
+      "psnr_db": 39.80926578706411,
+      "target_psnr_db": 33.04160133348109,
+      "target_range_rmse_mm": 41.687268763780594,
+      "target_range_coverage": 0.9987247006589046,
+      "ssim": 0.9703986644744873
+    },
+    {
+      "id": "0162",
+      "psnr_db": 37.41239023959016,
+      "target_psnr_db": 30.182378213839407,
+      "target_range_rmse_mm": 46.74539342522621,
+      "target_range_coverage": 0.9997043825290075,
+      "ssim": 0.9524099230766296
+    },
+    {
+      "id": "0179",
+      "psnr_db": 39.38768426143839,
+      "target_psnr_db": 32.713234255119296,
+      "target_range_rmse_mm": 36.98480874300003,
+      "target_range_coverage": 0.9991977000735441,
+      "ssim": 0.9679848551750183
+    }
+  ],
+  "provenance": "Transcribed from supplied 05_nerf.py evaluate console output; not original metrics.json",
+  "resolution": 512,
+  "samples": 128
+}

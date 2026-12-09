@@ -1,0 +1,96 @@
+{
+  "split": "validation",
+  "mean": {
+    "psnr_db": 38.03139891183806,
+    "target_psnr_db": 29.54792669483796,
+    "target_range_rmse_mm": 78.06994430720806,
+    "target_range_coverage": 0.9993352639567579,
+    "ssim": 0.9543325543403626
+  },
+  "per_view": [
+    {
+      "id": "0012",
+      "psnr_db": 37.93254434455305,
+      "target_psnr_db": 28.831407516957942,
+      "target_range_rmse_mm": 148.7031728029251,
+      "target_range_coverage": 0.9989856947990626,
+      "ssim": 0.9516351819038391
+    },
+    {
+      "id": "0024",
+      "psnr_db": 37.835720455199265,
+      "target_psnr_db": 28.404814265877437,
+      "target_range_rmse_mm": 102.92360931634903,
+      "target_range_coverage": 0.9990569117487033,
+      "ssim": 0.9479372501373291
+    },
+    {
+      "id": "0048",
+      "psnr_db": 37.33763387351442,
+      "target_psnr_db": 28.817246894508987,
+      "target_range_rmse_mm": 105.72416335344315,
+      "target_range_coverage": 0.9993929712460063,
+      "ssim": 0.9477481245994568
+    },
+    {
+      "id": "0060",
+      "psnr_db": 38.050533438758244,
+      "target_psnr_db": 28.785140113771646,
+      "target_range_rmse_mm": 99.94562715291977,
+      "target_range_coverage": 0.9995083233827351,
+      "ssim": 0.9528670310974121
+    },
+    {
+      "id": "0084",
+      "psnr_db": 37.13940932443043,
+      "target_psnr_db": 28.84435153896912,
+      "target_range_rmse_mm": 73.606476187706,
+      "target_range_coverage": 0.9995479068085235,
+      "ssim": 0.9452168941497803
+    },
+    {
+      "id": "0096",
+      "psnr_db": 38.424129764088725,
+      "target_psnr_db": 29.514252123219467,
+      "target_range_rmse_mm": 65.9760981798172,
+      "target_range_coverage": 0.9992386878951375,
+      "ssim": 0.9581423401832581
+    },
+    {
+      "id": "0120",
+      "psnr_db": 37.37074259455509,
+      "target_psnr_db": 29.280873938014214,
+      "target_range_rmse_mm": 51.17599666118622,
+      "target_range_coverage": 0.9995900071065434,
+      "ssim": 0.9475679397583008
+    },
+    {
+      "id": "0132",
+      "psnr_db": 38.769524993062625,
+      "target_psnr_db": 30.508915244417683,
+      "target_range_rmse_mm": 52.5369793176651,
+      "target_range_coverage": 0.9993774088348651,
+      "ssim": 0.9647294878959656
+    },
+    {
+      "id": "0156",
+      "psnr_db": 38.25369577456291,
+      "target_psnr_db": 30.702167241314783,
+      "target_range_rmse_mm": 43.81869360804558,
+      "target_range_coverage": 0.9998240144810941,
+      "ssim": 0.9587610363960266
+    },
+    {
+      "id": "0168",
+      "psnr_db": 39.200054555655846,
+      "target_psnr_db": 31.790098071328387,
+      "target_range_rmse_mm": 36.28862649202347,
+      "target_range_coverage": 0.9988307132649084,
+      "ssim": 0.9687202572822571
+    }
+  ],
+  "gt_depth_used_for_training": false,
+  "gt_depth_used_for_evaluation": true,
+  "reference": "GT target-masked RGB on black background",
+  "range": "conditional expected ray range, meters; NaN opacity < 0.5"
+}

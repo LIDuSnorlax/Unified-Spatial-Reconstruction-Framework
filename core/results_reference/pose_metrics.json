@@ -1,0 +1,220 @@
+{
+  "evaluation_only": true,
+  "alignment": "SE3 from LiDAR centers only",
+  "registered": 42,
+  "total": 78,
+  "ate_rmse_mm": 27.7247141597304,
+  "rotation_mean_deg": 0.869835037634133,
+  "per_pose": [
+    {
+      "id": "0011",
+      "translation_mm": 27.5422755370768,
+      "rotation_deg": 0.54007317927264
+    },
+    {
+      "id": "0012",
+      "translation_mm": 24.952747731587557,
+      "rotation_deg": 0.5456713913322822
+    },
+    {
+      "id": "0013",
+      "translation_mm": 19.833547327606446,
+      "rotation_deg": 0.7791239769606755
+    },
+    {
+      "id": "0014",
+      "translation_mm": 14.99433740632864,
+      "rotation_deg": 0.7314380055015892
+    },
+    {
+      "id": "0016",
+      "translation_mm": 22.709649859020544,
+      "rotation_deg": 0.6677866779706327
+    },
+    {
+      "id": "0017",
+      "translation_mm": 11.65902626698389,
+      "rotation_deg": 0.29084552537480723
+    },
+    {
+      "id": "0018",
+      "translation_mm": 15.28429438005292,
+      "rotation_deg": 0.2260820212913938
+    },
+    {
+      "id": "0019",
+      "translation_mm": 15.465466212074412,
+      "rotation_deg": 0.2785143550028279
+    },
+    {
+      "id": "0021",
+      "translation_mm": 30.816024796524946,
+      "rotation_deg": 0.7819809607811212
+    },
+    {
+      "id": "0022",
+      "translation_mm": 17.764853297340828,
+      "rotation_deg": 0.9630456523950688
+    },
+    {
+      "id": "0023",
+      "translation_mm": 11.765441294993899,
+      "rotation_deg": 0.626211991361073
+    },
+    {
+      "id": "0024",
+      "translation_mm": 25.13401687149178,
+      "rotation_deg": 1.160939795908327
+    },
+    {
+      "id": "0025",
+      "translation_mm": 22.14169932844789,
+      "rotation_deg": 0.8472671311235935
+    },
+    {
+      "id": "0026",
+      "translation_mm": 20.42904944876362,
+      "rotation_deg": 0.7672249657831893
+    },
+    {
+      "id": "0027",
+      "translation_mm": 22.59285898327439,
+      "rotation_deg": 0.5967880101104263
+    },
+    {
+      "id": "0028",
+      "translation_mm": 30.271281237648477,
+      "rotation_deg": 1.1977058981579196
+    },
+    {
+      "id": "0041",
+      "translation_mm": 15.514947325664457,
+      "rotation_deg": 0.6462293561997916
+    },
+    {
+      "id": "0042",
+      "translation_mm": 29.1003019423465,
+      "rotation_deg": 0.9481129657555135
+    },
+    {
+      "id": "0043",
+      "translation_mm": 14.971123594711242,
+      "rotation_deg": 0.5755612975472105
+    },
+    {
+      "id": "0044",
+      "translation_mm": 11.344491597961285,
+      "rotation_deg": 0.36017149194581016
+    },
+    {
+      "id": "0046",
+      "translation_mm": 16.798328375761358,
+      "rotation_deg": 0.13011719316097775
+    },
+    {
+      "id": "0047",
+      "translation_mm": 24.554700064525584,
+      "rotation_deg": 0.5960806798562553
+    },
+    {
+      "id": "0048",
+      "translation_mm": 26.14987371551558,
+      "rotation_deg": 0.8034134564455342
+    },
+    {
+      "id": "0049",
+      "translation_mm": 25.01595685050464,
+      "rotation_deg": 0.3896852684210665
+    },
+    {
+      "id": "0051",
+      "translation_mm": 16.447195314307884,
+      "rotation_deg": 0.5617629286185603
+    },
+    {
+      "id": "0052",
+      "translation_mm": 10.166331967266945,
+      "rotation_deg": 0.553096420015026
+    },
+    {
+      "id": "0053",
+      "translation_mm": 15.313625141299614,
+      "rotation_deg": 0.6334466448160714
+    },
+    {
+      "id": "0054",
+      "translation_mm": 9.777744097395301,
+      "rotation_deg": 0.6010481289912829
+    },
+    {
+      "id": "0055",
+      "translation_mm": 25.670985937282946,
+      "rotation_deg": 1.3085603462835902
+    },
+    {
+      "id": "0056",
+      "translation_mm": 10.283592391867817,
+      "rotation_deg": 0.687870525412275
+    },
+    {
+      "id": "0057",
+      "translation_mm": 17.578044361967873,
+      "rotation_deg": 1.086998958554424
+    },
+    {
+      "id": "0058",
+      "translation_mm": 24.748661608976875,
+      "rotation_deg": 1.3605569544654184
+    },
+    {
+      "id": "0073",
+      "translation_mm": 16.72097678924338,
+      "rotation_deg": 0.2976593694714943
+    },
+    {
+      "id": "0074",
+      "translation_mm": 13.883798228510551,
+      "rotation_deg": 0.3990101684693897
+    },
+    {
+      "id": "0076",
+      "translation_mm": 29.699716925059715,
+      "rotation_deg": 0.7876729552794715
+    },
+    {
+      "id": "0077",
+      "translation_mm": 25.479316741063677,
+      "rotation_deg": 0.7495946019510333
+    },
+    {
+      "id": "0081",
+      "translation_mm": 76.40429613913857,
+      "rotation_deg": 2.7856761285408322
+    },
+    {
+      "id": "0082",
+      "translation_mm": 63.28668890356648,
+      "rotation_deg": 2.402259381216051
+    },
+    {
+      "id": "0083",
+      "translation_mm": 60.1172622710649,
+      "rotation_deg": 2.2458497965796855
+    },
+    {
+      "id": "0084",
+      "translation_mm": 36.72546032245371,
+      "rotation_deg": 1.3513782772046188
+    },
+    {
+      "id": "0085",
+      "translation_mm": 35.41134114626465,
+      "rotation_deg": 1.7231345638756324
+    },
+    {
+      "id": "0086",
+      "translation_mm": 26.48636562016378,
+      "rotation_deg": 1.5474241832290059
+    }
+  ]
+}

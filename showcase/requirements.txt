@@ -1,0 +1,6 @@
+# Compatibility suggestions, not an exact environment lock. Python 3.11 recommended.
+# Install PyTorch separately using its official CPU/CUDA selector.
+numpy==1.26.4
+scipy==1.13.1
+Pillow>=10,<13
+scikit-image>=0.22,<0.26

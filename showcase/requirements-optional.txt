@@ -1,0 +1,5 @@
+-r requirements.txt
+# Blind registration and interactive PLY viewing
+open3d==0.19.0
+# MP4 encoding fallback if system FFmpeg is unavailable
+imageio-ffmpeg
